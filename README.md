@@ -9,6 +9,7 @@ When not coding or teaching, Adrian likes to spend time with his wife Claudia, h
 ## Blog: akos.ma
 
 <!-- AKOSMA:START -->
+- [Consulting](https://akos.ma/blog/consulting/)
 - [The IT Dead End](https://akos.ma/blog/the-it-dead-end/)
 - [Pumper Nic](https://akos.ma/blog/pumper-nic/)
 - [Visual Studio Code](https://akos.ma/blog/visual-studio-code/)
@@ -18,7 +19,6 @@ When not coding or teaching, Adrian likes to spend time with his wife Claudia, h
 - [Solving Systems of Linear Equations with Matrices](https://akos.ma/blog/solving-systems-of-linear-equations-with-matrices/)
 - [UAP or UFO, Buenos Aires, 1985](https://akos.ma/blog/uap-or-ufo-buenos-aires-1985/)
 - [Old Smuggler](https://akos.ma/blog/old-smuggler/)
-- [Notes About &quot;Super Nintendo&quot; by Keza MacDonald](https://akos.ma/blog/notes-about-super-nintendo-by-keza-macdonald/)
 <!-- AKOSMA:END -->
 
 ## Magazine: De Programmatica Ipsum
