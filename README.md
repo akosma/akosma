@@ -24,16 +24,16 @@ When not coding or teaching, Adrian likes to spend time with his wife Claudia, h
 ## Magazine: De Programmatica Ipsum
 
 <!-- DEPROGIPSUM:START -->
+- [Issue 099: Software Forges](https://deprogrammaticaipsum.com/issue-99-software-forges/)
+- [Measure Zero Times, Think Once](https://deprogrammaticaipsum.com/measure-zero-times-think-once/)
+- [When The Bazaar Becomes A Cathedral](https://deprogrammaticaipsum.com/when-the-bazaar-becomes-a-cathedral/)
+- [Mathias De Maré &amp; Contributors](https://deprogrammaticaipsum.com/mathias-de-mare-contributors/)
+- [Steven Weber](https://deprogrammaticaipsum.com/steven-weber/)
 - [Issue 098: Apple](https://deprogrammaticaipsum.com/issue-98-apple/)
 - [How Could That Possibly Work?](https://deprogrammaticaipsum.com/how-could-that-possibly-work/)
 - [The Subtle Art Of Hating Developers](https://deprogrammaticaipsum.com/the-subtle-art-of-hating-developers/)
 - [Steve Gets Trolled](https://deprogrammaticaipsum.com/steve-gets-trolled/)
 - [Sonia Devillers](https://deprogrammaticaipsum.com/sonia-devillers/)
-- [Jim Carlton](https://deprogrammaticaipsum.com/jim-carlton/)
-- [Andy Hertzfeld](https://deprogrammaticaipsum.com/andy-hertzfeld/)
-- [Issue 097: File Systems](https://deprogrammaticaipsum.com/issue-97-file-systems/)
-- [No File System Is Fit For Purpose](https://deprogrammaticaipsum.com/no-file-system-is-fit-for-purpose/)
-- [Everything Is A File](https://deprogrammaticaipsum.com/everything-is-a-file/)
 <!-- DEPROGIPSUM:END -->
 
 ## Interests
