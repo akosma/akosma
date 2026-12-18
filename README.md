@@ -9,6 +9,7 @@ When not coding or teaching, Adrian likes to spend time with his wife Claudia, h
 ## Blog: akos.ma
 
 <!-- AKOSMA:START -->
+- [Sounds of Buenos Aires](https://akos.ma/blog/sounds-of-buenos-aires/)
 - [Dealing With Windows](https://akos.ma/blog/dealing-with-windows/)
 - [How To Download Videos With yt-dlp](https://akos.ma/blog/how-to-download-videos-with-yt-dlp/)
 - [Consulting](https://akos.ma/blog/consulting/)
@@ -18,7 +19,6 @@ When not coding or teaching, Adrian likes to spend time with his wife Claudia, h
 - [Patterns in AI-Driven Software Development](https://akos.ma/blog/patterns-in-ai-driven-software-development/)
 - [Giger Museum](https://akos.ma/blog/giger-museum/)
 - [Embedding PDFs on Web Pages](https://akos.ma/blog/embedding-pdfs-on-web-pages/)
-- [Solving Systems of Linear Equations with Matrices](https://akos.ma/blog/solving-systems-of-linear-equations-with-matrices/)
 <!-- AKOSMA:END -->
 
 ## Magazine: De Programmatica Ipsum
